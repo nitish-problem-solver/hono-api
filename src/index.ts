@@ -8,8 +8,9 @@ import { BcryptPasswordService } from "./infrastructure/services/BcryptPasswordS
 import { createAuthController } from "./interfaces/http/AuthController.js";
 import { createUserController } from "./interfaces/http/UserController.js";
 
-
 const app = new Hono().basePath("/api");
+
+
 
 // CORS Middleware
 app.use("/*", cors({
